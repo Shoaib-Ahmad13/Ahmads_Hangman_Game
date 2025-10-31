@@ -1,0 +1,396 @@
+Dog
+Cat
+Elephant
+Lion
+Tiger
+Leopard
+Cheetah
+Giraffe
+Zebra
+Horse
+Donkey
+Mule
+Cow
+Buffalo
+Goat
+Sheep
+Pig
+Deer
+Moose
+Antelope
+Bison
+Camel
+Llama
+Alpaca
+Kangaroo
+Koala
+Panda
+Sloth
+Monkey
+Chimpanzee
+Gorilla
+Orangutan
+Baboon
+Lemur
+Hyena
+Fox
+Wolf
+Bear
+Polar bear
+Grizzly bear
+Puma
+Jaguar
+Otter
+Beaver
+Hedgehog
+Porcupine
+Rabbit
+Hare
+Squirrel
+Chipmunk
+Mouse
+Rat
+Hamster
+Gerbil
+Mole
+Bat
+Whale
+Dolphin
+Shark
+Octopus
+Squid
+Seal
+Walrus
+Sea lion
+Penguin
+Pelican
+Flamingo
+Swan
+Duck
+Goose
+Chicken
+Rooster
+Hen
+Turkey
+Peacock
+Parrot
+Macaw
+Cockatoo
+Canary
+Finch
+Sparrow
+Crow
+Raven
+Magpie
+Pigeon
+Dove
+Eagle
+Hawk
+Falcon
+Owl
+Vulture
+Heron
+Stork
+Crane
+Ibis
+Kingfisher
+Woodpecker
+Toucan
+Hummingbird
+Robin
+Bluebird
+Cardinal
+Goldfinch
+Lark
+Wren
+Cuckoo
+Kite
+Buzzard
+Egret
+Cormorant
+Seagull
+Albatross
+Tern
+Puffin
+Parakeet
+Quail
+Pheasant
+Ostrich
+Emu
+Cassowary
+Rhea
+Tapir
+Rhinoceros
+Hippopotamus
+Crocodile
+Alligator
+Turtle
+Tortoise
+Lizard
+Gecko
+Chameleon
+Iguana
+Komodo dragon
+Snake
+Python
+Cobra
+Viper
+Anaconda
+Boa
+Frog
+Toad
+Newt
+Salamander
+Axolotl
+Fish
+Goldfish
+Betta
+Guppy
+Carp
+Trout
+Salmon
+Bass
+Catfish
+Piranha
+Eel
+Jellyfish
+Starfish
+Crab
+Lobster
+Shrimp
+Prawn
+Clam
+Oyster
+Mussel
+Snail
+Slug
+Earthworm
+Centipede
+Millipede
+Spider
+Scorpion
+Ant
+Bee
+Wasp
+Hornet
+Butterfly
+Moth
+Beetle
+Ladybug
+Grasshopper
+Cricket
+Locust
+Dragonfly
+Damselfly
+Firefly
+Termite
+Cockroach
+Flea
+Tick
+Louse
+Mosquito
+Caterpillar
+Silkworm
+Barnacle
+Coral
+Sea urchin
+Sea cucumber
+Jellyfish
+Seahorse
+Stingray
+Manta ray
+Swordfish
+Marlin
+Tuna
+Barracuda
+Angelfish
+Clownfish
+Lionfish
+Pufferfish
+Mackerel
+Anchovy
+Sardine
+Cod
+Haddock
+Halibut
+Snapper
+Grouper
+Flounder
+Ray
+Crayfish
+Hermit crab
+Sea anemone
+Walrus
+Narwhal
+Manatee
+Dugong
+Porpoise
+Sealion
+Caracal
+Serval
+Ocelot
+Margay
+Bobcat
+Lynx
+Cougar
+Snow leopard
+Red panda
+Badger
+Raccoon
+Skunk
+Weasel
+Ferret
+Marten
+Wolverine
+Meerkat
+Civet
+Genet
+Mongoos
+Aardvark
+Armadillo
+Anteater
+Echidna
+Platypus
+Opossum
+Tasmanian devil
+Wallaby
+Quokka
+Numbat
+Bandicoot
+Koala
+Kinkajou
+Capybara
+Agouti
+Cavy
+Chinchilla
+Vole
+Shrew
+Tarsier
+Aye-aye
+Proboscis monkey
+Mandrill
+Drill
+Langur
+Gibbon
+Bonobo
+Howler monkey
+Spider monkey
+Saki
+Uakari
+Bushbaby
+Colobus
+Patas monkey
+Babirusa
+Warthog
+Boar
+Tapir
+Okapi
+Gaur
+Saiga
+Elk
+Reindeer
+Caribou
+Impala
+Gazelle
+Springbok
+Kudu
+Nyala
+Waterbuck
+Eland
+Addax
+Oryx
+Markhor
+Ibex
+Tahr
+Chamois
+Musk ox
+Yak
+Zebu
+Cattle
+Bull
+Ox
+Cow
+Calf
+Horse
+Stallion
+Mare
+Foal
+Donkey
+Burro
+Ass
+Mule
+Hinny
+Cat
+Kitten
+Dog
+Puppy
+Wolfdog
+Coyote
+Jackal
+Dhole
+African wild dog
+Fennec fox
+Arctic fox
+Red fox
+Silver fox
+Bat-eared fox
+Raccoon dog
+Tanuki
+Mongoose
+Otter
+Stoat
+Ermine
+Sable
+Sea otter
+River otter
+Beaver
+Nutria
+Muskrat
+Porcupine
+Hedgehog
+Pangolin
+Maned wolf
+Bush dog
+Sun bear
+Sloth bear
+Spectacled bear
+Giant panda
+Polar bear
+Brown bear
+Black bear
+Koala
+Kangaroo
+Wallaroo
+Tree kangaroo
+Quoll
+Dasyure
+Tasmanian tiger
+Bilby
+Bandicoot
+Sugar glider
+Flying squirrel
+Ground squirrel
+Prairie dog
+Marmot
+Groundhog
+Woodchuck
+Chipmunk
+Jerboa
+Gerbil
+Hamster
+Rat
+Mouse
+Vole
+Lemming
+Dormouse
+Beaver
+Muskrat
+Nutria
+Porcupine
+Capybara
+Agouti
+Cavy
+Chinchilla
+Degus
+Paca
+Pika

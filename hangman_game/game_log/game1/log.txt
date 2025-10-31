@@ -1,0 +1,33 @@
+Game 1 Log
+Timestamp: 2025-10-31 04:29:34
+
+Category: Animals
+Word: PEACOCK
+Word Length: 7
+
+Guesses (in order):
+1. A -> Correct
+2. G -> Wrong
+3. A -> Repeated
+4. F -> Wrong
+5. D -> Wrong
+6. S -> Wrong
+7. B -> Wrong
+8. V -> Wrong
+
+Wrong Guesses List: G, F, D, S, B, V
+Wrong Guesses Count: 6
+Remaining Attempts at End: 0
+
+Final Result: Loss
+Score for this game: 0
+
+--- Progress Trace ---
+-> _ _ _ _ _ _ _
+-> _ _ A _ _ _ _
+-> _ _ A _ _ _ _
+-> _ _ A _ _ _ _
+-> _ _ A _ _ _ _
+-> _ _ A _ _ _ _
+-> _ _ A _ _ _ _
+-> _ _ A _ _ _ _

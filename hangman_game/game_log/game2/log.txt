@@ -1,0 +1,32 @@
+Game 2 Log
+Timestamp: 2025-10-31 04:36:28
+
+Category: Countries
+Word: VANUATU
+Word Length: 7
+
+Guesses (in order):
+1. A -> Correct
+2. B -> Wrong
+3. I -> Wrong
+4. D -> Wrong
+5. L -> Wrong
+6. E -> Wrong
+7. F -> Wrong
+
+Wrong Guesses List: B, I, D, L, E, F
+Wrong Guesses Count: 6
+Remaining Attempts at End: 0
+
+Final Result: Loss
+Score for this game: 0
+
+--- Progress Trace ---
+-> _ _ _ _ _ _ _
+-> _ A _ _ A _ _
+-> _ A _ _ A _ _
+-> _ A _ _ A _ _
+-> _ A _ _ A _ _
+-> _ A _ _ A _ _
+-> _ A _ _ A _ _
+-> _ A _ _ A _ _
